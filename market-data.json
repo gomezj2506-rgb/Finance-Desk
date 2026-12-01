@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-01T09:23:38.538Z",
-  "updated_label": "Dec 1, 2026, 4:23 AM ET",
+  "updated_utc": "2026-12-01T09:54:03.752Z",
+  "updated_label": "Dec 1, 2026, 4:54 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 744,
+  "quote_age_min": 774,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-on tone (last session). S&P closed +0.6%, 5/11 sectors higher. Comm Svcs led (+1.7%); Staples lagged (-1.6%). Your book: semis (SMH) +2.1%, INTC +3.1%, NVDA +1.4%.",
   "brief": {
-    "asof": "Dec 1, 2026, 4:23 AM ET",
+    "asof": "Dec 1, 2026, 4:54 AM ET",
     "session": "prior_close",
     "picture": "Risk-on tone (last session). S&P closed +0.6%, 5/11 sectors higher. Comm Svcs led (+1.7%); Staples lagged (-1.6%).",
     "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +0.5%) over defensives (-0.9%) — a risk-on, growth-seeking tilt.",
@@ -212,6 +212,12 @@
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (+6.6% cumulative), semis +8.9%. On the week, Materials leads (+10.1%) and Energy trails (+2.7%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
+      {
+        "headline": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
+        "tag": "Market"
+      },
       {
         "headline": "Israel's Eisenkot speaks with Trump as coalition talks gain steam - Reuters",
         "source": "Reuters",
@@ -222,12 +228,6 @@
         "headline": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "Indian rupee climbs past 92/USD as tide turns among speculators, hedgers - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k?oc=5",
         "tag": "Market"
       },
       {
