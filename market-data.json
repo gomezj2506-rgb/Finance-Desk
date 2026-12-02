@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-02T16:10:38.089Z",
-  "updated_label": "Dec 2, 2026, 11:10 AM ET",
+  "updated_utc": "2026-12-02T16:45:16.947Z",
+  "updated_label": "Dec 2, 2026, 11:45 AM ET",
   "session": "intraday",
   "stamp_prefix": "DURING SESSION ·",
   "status_pill": "LIVE",
-  "quote_age_min": 0,
+  "quote_age_min": 1,
   "stale": false,
   "source": "Finnhub",
   "indices": [
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 739.53,
-      "change": 0.48,
-      "pct": 0.0649,
-      "ts": 1796227812
+      "price": 738.8,
+      "change": -0.25,
+      "pct": -0.0338,
+      "ts": 1796229882
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 665.94,
-      "change": -4.07,
-      "pct": -0.6075,
-      "ts": 1796227812
+      "price": 665.5,
+      "change": -4.51,
+      "pct": -0.6731,
+      "ts": 1796229883
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 513.4,
-      "change": 4.24,
-      "pct": 0.8327,
-      "ts": 1796227806
+      "price": 512.96,
+      "change": 3.8,
+      "pct": 0.7463,
+      "ts": 1796229882
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 276.73,
-      "change": 1.21,
-      "pct": 0.4392,
-      "ts": 1796227811
+      "price": 276.61,
+      "change": 1.09,
+      "pct": 0.3956,
+      "ts": 1796229880
     }
   ],
   "sectors": [
@@ -46,92 +46,92 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 163.71,
-      "change": -1.83,
-      "pct": -1.1055,
-      "ts": 1796227808
+      "price": 163.58,
+      "change": -1.96,
+      "pct": -1.184,
+      "ts": 1796229883
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 456.25,
-      "change": -10.88,
-      "pct": -2.3291,
-      "ts": 1796227810
+      "price": 455.7,
+      "change": -11.43,
+      "pct": -2.4469,
+      "ts": 1796229882
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 110.41,
-      "change": -0.48,
-      "pct": -0.4329,
-      "ts": 1796227806
+      "price": 110.5,
+      "change": -0.39,
+      "pct": -0.3517,
+      "ts": 1796229860
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 121.62,
-      "change": 0.21,
-      "pct": 0.173,
-      "ts": 1796227810
+      "price": 121.53,
+      "change": 0.12,
+      "pct": 0.0988,
+      "ts": 1796229880
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 57.52,
-      "change": 0.68,
-      "pct": 1.1963,
-      "ts": 1796227810
+      "price": 57.36,
+      "change": 0.52,
+      "pct": 0.9148,
+      "ts": 1796229902
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 171.19,
-      "change": 1.17,
-      "pct": 0.6882,
-      "ts": 1796227809
+      "price": 170.78,
+      "change": 0.76,
+      "pct": 0.447,
+      "ts": 1796229905
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 51.66,
-      "change": -0.04,
-      "pct": -0.0774,
-      "ts": 1796227808
+      "price": 51.6,
+      "change": -0.1,
+      "pct": -0.1934,
+      "ts": 1796229902
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 64.07,
-      "change": 0.98,
-      "pct": 1.5533,
-      "ts": 1796227810
+      "price": 63.89,
+      "change": 0.8,
+      "pct": 1.268,
+      "ts": 1796229906
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 184.6,
-      "change": 3.81,
-      "pct": 2.1074,
-      "ts": 1796227811
+      "price": 184.21,
+      "change": 3.42,
+      "pct": 1.8917,
+      "ts": 1796229905
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 91.41,
-      "change": 0.89,
-      "pct": 0.9832,
-      "ts": 1796227805
+      "price": 91.6,
+      "change": 1.08,
+      "pct": 1.1931,
+      "ts": 1796229906
     },
     {
       "sym": "XLU",
@@ -140,7 +140,7 @@
       "price": 44.51,
       "change": 0.62,
       "pct": 1.4126,
-      "ts": 1796227809
+      "ts": 1796229903
     },
     {
       "sym": "XLRE",
@@ -149,73 +149,79 @@
       "price": 43.79,
       "change": 0.23,
       "pct": 0.528,
-      "ts": 1796227798
+      "ts": 1796229887
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 59.76,
-      "change": -2.78,
-      "pct": -4.4452,
-      "ts": 1796227812
+      "price": 59.98,
+      "change": -2.56,
+      "pct": -4.0934,
+      "ts": 1796229906
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 151.61,
-      "change": -5.06,
-      "pct": -3.2297,
-      "ts": 1796227812
+      "price": 151.55,
+      "change": -5.12,
+      "pct": -3.268,
+      "ts": 1796229906
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 293.43,
-      "change": -6.545,
-      "pct": -2.1818,
-      "ts": 1796227812
+      "price": 292.96,
+      "change": -7.015,
+      "pct": -2.3385,
+      "ts": 1796229905
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 30.73,
-      "change": 0.24,
-      "pct": 0.7871,
-      "ts": 1796227810
+      "price": 30.55,
+      "change": 0.06,
+      "pct": 0.1968,
+      "ts": 1796229895
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 679.8,
-      "change": 0.47,
-      "pct": 0.0692,
-      "ts": 1796227810
+      "price": 678.9,
+      "change": -0.43,
+      "pct": -0.0633,
+      "ts": 1796229903
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 145.52,
-    "change": 1.97,
-    "pct": 1.3723,
-    "ts": 1796227808
+    "price": 144.45,
+    "change": 0.9,
+    "pct": 0.627,
+    "ts": 1796229902
   },
-  "narrative": "Mixed tape. S&P trading +0.1%, 8/11 sectors higher. Health Care led (+2.1%); Technology lagged (-1.1%). Your book: semis (SMH) -2.3%, INTC -4.4%, NVDA -3.2%.",
+  "narrative": "Mixed tape. S&P trading -0.0%, 8/11 sectors higher. Health Care led (+1.9%); Technology lagged (-1.2%). Your book: semis (SMH) -2.4%, INTC -4.1%, NVDA -3.3%.",
   "brief": {
-    "asof": "Dec 2, 2026, 11:10 AM ET",
+    "asof": "Dec 2, 2026, 11:45 AM ET",
     "session": "intraday",
-    "picture": "Mixed tape. S&P trading +0.1%, 8/11 sectors higher. Health Care led (+2.1%); Technology lagged (-1.1%).",
-    "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg +1.3%) over cyclicals (+0.3%) — a cautious, risk-off tilt.",
-    "book": "Your book: semis (SMH) -2.3%, INTC -4.4%, NVDA -3.2%.",
+    "picture": "Mixed tape. S&P trading -0.0%, 8/11 sectors higher. Health Care led (+1.9%); Technology lagged (-1.2%).",
+    "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg +1.3%) over cyclicals (+0.1%) — a cautious, risk-off tilt.",
+    "book": "Your book: semis (SMH) -2.4%, INTC -4.1%, NVDA -3.3%.",
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (+6.6% cumulative), semis +8.9%. On the week, Materials leads (+10.1%) and Energy trails (+2.7%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+        "headline": "3 questions Salesforce must answer to get its stock moving higher again",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
+        "url": "https://www.cnbc.com/investingclub/2026/12/02/3-questions-salesforce-must-answer-to-get-its-stock-moving-higher-again.html",
+        "tag": "Market"
+      },
+      {
+        "headline": "Here's why apartment rents heated up during the slowest month of the year",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
         "tag": "Market"
       },
       {
@@ -225,19 +231,13 @@
         "tag": "Market"
       },
       {
-        "headline": "UAE pulls out of Sudan peace group as efforts to end war falter - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
+        "headline": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
+        "headline": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
