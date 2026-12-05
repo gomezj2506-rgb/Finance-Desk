@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-05T02:27:49.194Z",
-  "updated_label": "Dec 4, 2026, 9:27 PM ET",
+  "updated_utc": "2026-12-05T02:52:39.869Z",
+  "updated_label": "Dec 4, 2026, 9:52 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 328,
+  "quote_age_min": 353,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-off tone. S&P closed -1.5%, 5/11 sectors higher. Health Care led (+1.6%); Technology lagged (-3.8%). Your book: semis (SMH) -6.0%, INTC -7.2%, NVDA -7.8%.",
   "brief": {
-    "asof": "Dec 4, 2026, 9:27 PM ET",
+    "asof": "Dec 4, 2026, 9:52 PM ET",
     "session": "close",
     "picture": "Risk-off tone. S&P closed -1.5%, 5/11 sectors higher. Health Care led (+1.6%); Technology lagged (-3.8%).",
     "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg +0.8%) over cyclicals (-0.8%) — a cautious, risk-off tilt.",
