@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-05T02:52:39.869Z",
-  "updated_label": "Dec 4, 2026, 9:52 PM ET",
-  "session": "close",
-  "stamp_prefix": "AT CLOSE ·",
-  "status_pill": "CLOSE",
-  "quote_age_min": 353,
+  "updated_utc": "2026-12-08T06:45:41.022Z",
+  "updated_label": "Dec 8, 2026, 1:45 AM ET",
+  "session": "prior_close",
+  "stamp_prefix": "LAST CLOSE ·",
+  "status_pill": "LAST CLOSE",
+  "quote_age_min": 586,
   "stale": false,
   "source": "Finnhub",
   "indices": [
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 728.08,
-      "change": -11.1,
-      "pct": -1.5017,
-      "ts": 1796418000
+      "price": 721.14,
+      "change": -6.94,
+      "pct": -0.9532,
+      "ts": 1796677200
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 654.41,
-      "change": -17.75,
-      "pct": -2.6407,
-      "ts": 1796418000
+      "price": 644.16,
+      "change": -10.25,
+      "pct": -1.5663,
+      "ts": 1796677200
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 507.56,
-      "change": -4.17,
-      "pct": -0.8149,
-      "ts": 1796418000
+      "price": 504.42,
+      "change": -3.14,
+      "pct": -0.6186,
+      "ts": 1796677200
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 275.8,
-      "change": -0.91,
-      "pct": -0.3289,
-      "ts": 1796418000
+      "price": 271.44,
+      "change": -4.36,
+      "pct": -1.5809,
+      "ts": 1796677200
     }
   ],
   "sectors": [
@@ -46,198 +46,198 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 160.81,
-      "change": -6.28,
-      "pct": -3.7585,
-      "ts": 1796418000
+      "price": 157.23,
+      "change": -3.58,
+      "pct": -2.2262,
+      "ts": 1796677200
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 440.79,
-      "change": -28.38,
-      "pct": -6.049,
-      "ts": 1796418000
+      "price": 423.32,
+      "change": -17.47,
+      "pct": -3.9633,
+      "ts": 1796677200
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 108.03,
-      "change": -0.6,
-      "pct": -0.5523,
-      "ts": 1796418000
+      "price": 109.91,
+      "change": 1.88,
+      "pct": 1.7403,
+      "ts": 1796677200
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 119.95,
-      "change": -0.82,
-      "pct": -0.679,
-      "ts": 1796418000
+      "price": 117.33,
+      "change": -2.62,
+      "pct": -2.1842,
+      "ts": 1796677200
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 56.45,
-      "change": -0.15,
-      "pct": -0.265,
-      "ts": 1796418000
+      "price": 56.25,
+      "change": -0.2,
+      "pct": -0.3543,
+      "ts": 1796677200
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 170.65,
-      "change": -1.65,
-      "pct": -0.9576,
-      "ts": 1796418000
+      "price": 166.91,
+      "change": -3.74,
+      "pct": -2.1916,
+      "ts": 1796677200
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 52.59,
-      "change": 0.39,
-      "pct": 0.7471,
-      "ts": 1796418000
+      "price": 51.72,
+      "change": -0.87,
+      "pct": -1.6543,
+      "ts": 1796677200
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 62.91,
-      "change": 0.08,
-      "pct": 0.1273,
-      "ts": 1796418000
+      "price": 62.49,
+      "change": -0.42,
+      "pct": -0.6676,
+      "ts": 1796677200
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 185.38,
-      "change": 2.86,
-      "pct": 1.567,
-      "ts": 1796418000
+      "price": 185.34,
+      "change": -0.04,
+      "pct": -0.0216,
+      "ts": 1796677200
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 92.62,
-      "change": 0.92,
-      "pct": 1.0033,
-      "ts": 1796418000
+      "price": 92.45,
+      "change": -0.17,
+      "pct": -0.1835,
+      "ts": 1796677200
     },
     {
       "sym": "XLU",
       "name": "Utilities",
       "kind": "defensive",
-      "price": 44.41,
-      "change": -0.24,
-      "pct": -0.5375,
-      "ts": 1796418000
+      "price": 44.16,
+      "change": -0.25,
+      "pct": -0.5629,
+      "ts": 1796677200
     },
     {
       "sym": "XLRE",
       "name": "Real Estate",
       "kind": "defensive",
-      "price": 44.36,
-      "change": 0.47,
-      "pct": 1.0709,
-      "ts": 1796418000
+      "price": 44.19,
+      "change": -0.17,
+      "pct": -0.3832,
+      "ts": 1796677200
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 58.51,
-      "change": -4.55,
-      "pct": -7.2154,
-      "ts": 1796418000
+      "price": 55.64,
+      "change": -2.87,
+      "pct": -4.9051,
+      "ts": 1796677200
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 138.81,
-      "change": -11.76,
-      "pct": -7.8103,
-      "ts": 1796418000
+      "price": 130.87,
+      "change": -7.94,
+      "pct": -5.72,
+      "ts": 1796677200
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 285.39,
-      "change": -6.32,
-      "pct": -2.1665,
-      "ts": 1796418000
+      "price": 287.75,
+      "change": 2.36,
+      "pct": 0.8269,
+      "ts": 1796677200
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 30.13,
-      "change": -1.16,
-      "pct": -3.7073,
-      "ts": 1796418000
+      "price": 29.58,
+      "change": -0.55,
+      "pct": -1.8254,
+      "ts": 1796677200
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 669.37,
-      "change": -10.11,
-      "pct": -1.4879,
-      "ts": 1796418000
+      "price": 662.89,
+      "change": -6.48,
+      "pct": -0.9681,
+      "ts": 1796677200
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 138.58,
-    "change": -1.6,
-    "pct": -1.1414,
-    "ts": 1796418000
+    "price": 135.47,
+    "change": -3.11,
+    "pct": -2.2442,
+    "ts": 1796677200
   },
-  "narrative": "Risk-off tone. S&P closed -1.5%, 5/11 sectors higher. Health Care led (+1.6%); Technology lagged (-3.8%). Your book: semis (SMH) -6.0%, INTC -7.2%, NVDA -7.8%.",
+  "narrative": "Risk-off tone (last session). S&P closed -1.0%, 1/11 sectors higher. Comm Svcs led (+1.7%); Technology lagged (-2.2%). Your book: semis (SMH) -4.0%, INTC -4.9%, NVDA -5.7%.",
   "brief": {
-    "asof": "Dec 4, 2026, 9:52 PM ET",
-    "session": "close",
-    "picture": "Risk-off tone. S&P closed -1.5%, 5/11 sectors higher. Health Care led (+1.6%); Technology lagged (-3.8%).",
-    "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg +0.8%) over cyclicals (-0.8%) — a cautious, risk-off tilt.",
-    "book": "Your book: semis (SMH) -6.0%, INTC -7.2%, NVDA -7.8%.",
+    "asof": "Dec 8, 2026, 1:45 AM ET",
+    "session": "prior_close",
+    "picture": "Risk-off tone (last session). S&P closed -1.0%, 1/11 sectors higher. Comm Svcs led (+1.7%); Technology lagged (-2.2%).",
+    "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg -0.3%) over cyclicals (-1.1%) — a cautious, risk-off tilt.",
+    "book": "Your book: semis (SMH) -4.0%, INTC -4.9%, NVDA -5.7%.",
     "week": "Past 5 sessions: Technology closed lower in 4 of 5 (-5.9% cumulative), semis -11.1%. On the week, Materials leads (+7.5%) and Technology trails (-5.9%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
+        "headline": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Iranian president says Iran is ready for dialogue with US - Reuters",
+        "headline": "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+        "headline": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+        "headline": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Nvidia delays quarterly report over Huang’s affair",
+        "headline": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
