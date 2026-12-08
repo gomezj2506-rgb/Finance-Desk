@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-08T06:45:41.022Z",
-  "updated_label": "Dec 8, 2026, 1:45 AM ET",
+  "updated_utc": "2026-12-08T07:05:09.019Z",
+  "updated_label": "Dec 8, 2026, 2:05 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 586,
+  "quote_age_min": 605,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-off tone (last session). S&P closed -1.0%, 1/11 sectors higher. Comm Svcs led (+1.7%); Technology lagged (-2.2%). Your book: semis (SMH) -4.0%, INTC -4.9%, NVDA -5.7%.",
   "brief": {
-    "asof": "Dec 8, 2026, 1:45 AM ET",
+    "asof": "Dec 8, 2026, 2:05 AM ET",
     "session": "prior_close",
     "picture": "Risk-off tone (last session). S&P closed -1.0%, 1/11 sectors higher. Comm Svcs led (+1.7%); Technology lagged (-2.2%).",
     "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg -0.3%) over cyclicals (-1.1%) — a cautious, risk-off tilt.",
@@ -212,6 +212,12 @@
     "week": "Past 5 sessions: Technology closed lower in 4 of 5 (-5.9% cumulative), semis -11.1%. On the week, Materials leads (+7.5%) and Technology trails (-5.9%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
+      {
+        "headline": "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
+        "tag": "Market"
+      },
       {
         "headline": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
         "source": "Reuters",
@@ -222,12 +228,6 @@
         "headline": "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
         "tag": "Market"
       },
       {
