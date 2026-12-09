@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-09T04:48:56.997Z",
-  "updated_label": "Dec 8, 2026, 11:48 PM ET",
-  "session": "close",
-  "stamp_prefix": "AT CLOSE ·",
-  "status_pill": "CLOSE",
-  "quote_age_min": 469,
+  "updated_utc": "2026-12-09T05:39:40.217Z",
+  "updated_label": "Dec 9, 2026, 12:39 AM ET",
+  "session": "prior_close",
+  "stamp_prefix": "LAST CLOSE ·",
+  "status_pill": "LAST CLOSE",
+  "quote_age_min": 520,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -202,20 +202,20 @@
     "pct": 1.2549,
     "ts": 1796763600
   },
-  "narrative": "Mixed tone — index held up by megacaps despite weak breadth. S&P closed +0.4%, 4/11 sectors higher. Comm Svcs led (+1.7%); Materials lagged (-1.1%). Your book: semis (SMH) -0.1%, INTC -0.5%, NVDA -0.8%.",
+  "narrative": "Mixed tone (last session) — index held up by megacaps despite weak breadth. S&P closed +0.4%, 4/11 sectors higher. Comm Svcs led (+1.7%); Materials lagged (-1.1%). Your book: semis (SMH) -0.1%, INTC -0.5%, NVDA -0.8%.",
   "brief": {
-    "asof": "Dec 8, 2026, 11:48 PM ET",
-    "session": "close",
-    "picture": "Mixed tone — index held up by megacaps despite weak breadth. S&P closed +0.4%, 4/11 sectors higher. Comm Svcs led (+1.7%); Materials lagged (-1.1%).",
+    "asof": "Dec 9, 2026, 12:39 AM ET",
+    "session": "prior_close",
+    "picture": "Mixed tone (last session) — index held up by megacaps despite weak breadth. S&P closed +0.4%, 4/11 sectors higher. Comm Svcs led (+1.7%); Materials lagged (-1.1%).",
     "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +0.3%) over defensives (-0.5%) — a risk-on, growth-seeking tilt.",
     "book": "Your book: semis (SMH) -0.1%, INTC -0.5%, NVDA -0.8%.",
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (-1.3% cumulative), semis -4.2%. On the week, Materials leads (+5.7%) and Technology trails (-1.3%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+        "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
         "tag": "Market"
       },
       {
@@ -225,9 +225,9 @@
         "tag": "Market"
       },
       {
-        "headline": "Oil edges lower as US crude and fuel inventories rise - Reuters",
+        "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
         "tag": "Market"
       },
       {
