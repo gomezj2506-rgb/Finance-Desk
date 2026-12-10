@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-09T05:39:40.217Z",
-  "updated_label": "Dec 9, 2026, 12:39 AM ET",
+  "updated_utc": "2026-12-10T08:51:02.128Z",
+  "updated_label": "Dec 10, 2026, 3:51 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 520,
+  "quote_age_min": 711,
   "stale": false,
   "source": "Finnhub",
   "indices": [
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 724.36,
-      "change": 3.22,
-      "pct": 0.4465,
-      "ts": 1796763600
+      "price": 724.75,
+      "change": 0.39,
+      "pct": 0.0538,
+      "ts": 1796850000
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 649.73,
-      "change": 5.57,
-      "pct": 0.8647,
-      "ts": 1796763600
+      "price": 653.69,
+      "change": 3.96,
+      "pct": 0.6095,
+      "ts": 1796850000
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 507.52,
-      "change": 3.1,
-      "pct": 0.6146,
-      "ts": 1796763600
+      "price": 507.6,
+      "change": 0.08,
+      "pct": 0.0158,
+      "ts": 1796850000
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 270.49,
-      "change": -0.95,
-      "pct": -0.35,
-      "ts": 1796763600
+      "price": 272.44,
+      "change": 1.95,
+      "pct": 0.7209,
+      "ts": 1796850000
     }
   ],
   "sectors": [
@@ -46,198 +46,198 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 159.55,
-      "change": 2.32,
-      "pct": 1.4755,
-      "ts": 1796763600
+      "price": 160.87,
+      "change": 1.32,
+      "pct": 0.8273,
+      "ts": 1796850000
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 422.91,
-      "change": -0.41,
-      "pct": -0.0969,
-      "ts": 1796763600
+      "price": 435.76,
+      "change": 12.85,
+      "pct": 3.0385,
+      "ts": 1796850000
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 111.77,
-      "change": 1.86,
-      "pct": 1.6923,
-      "ts": 1796763600
+      "price": 111.34,
+      "change": -0.43,
+      "pct": -0.3847,
+      "ts": 1796850000
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 117.19,
-      "change": -0.14,
-      "pct": -0.1193,
-      "ts": 1796763600
+      "price": 116.71,
+      "change": -0.48,
+      "pct": -0.4096,
+      "ts": 1796850000
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 56.37,
-      "change": 0.12,
-      "pct": 0.2133,
-      "ts": 1796763600
+      "price": 56.2,
+      "change": -0.17,
+      "pct": -0.3016,
+      "ts": 1796850000
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 166.77,
-      "change": -0.14,
-      "pct": -0.0839,
-      "ts": 1796763600
+      "price": 168.58,
+      "change": 1.81,
+      "pct": 1.0853,
+      "ts": 1796850000
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 51.13,
-      "change": -0.59,
-      "pct": -1.1408,
-      "ts": 1796763600
+      "price": 51.78,
+      "change": 0.65,
+      "pct": 1.2713,
+      "ts": 1796850000
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 62.66,
-      "change": 0.17,
-      "pct": 0.272,
-      "ts": 1796763600
+      "price": 62.82,
+      "change": 0.16,
+      "pct": 0.2553,
+      "ts": 1796850000
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 185.1,
-      "change": -0.24,
-      "pct": -0.1295,
-      "ts": 1796763600
+      "price": 183.81,
+      "change": -1.29,
+      "pct": -0.6969,
+      "ts": 1796850000
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 91.98,
-      "change": -0.47,
-      "pct": -0.5084,
-      "ts": 1796763600
+      "price": 91.39,
+      "change": -0.59,
+      "pct": -0.6414,
+      "ts": 1796850000
     },
     {
       "sym": "XLU",
       "name": "Utilities",
       "kind": "defensive",
       "price": 43.72,
-      "change": -0.44,
-      "pct": -0.9964,
-      "ts": 1796763600
+      "change": 0,
+      "pct": 0,
+      "ts": 1796850000
     },
     {
       "sym": "XLRE",
       "name": "Real Estate",
       "kind": "defensive",
-      "price": 44.07,
-      "change": -0.12,
-      "pct": -0.2716,
-      "ts": 1796763600
+      "price": 44.2,
+      "change": 0.13,
+      "pct": 0.295,
+      "ts": 1796850000
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 55.35,
-      "change": -0.29,
-      "pct": -0.5212,
-      "ts": 1796763600
+      "price": 57.55,
+      "change": 2.2,
+      "pct": 3.9747,
+      "ts": 1796850000
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 129.86,
-      "change": -1.01,
-      "pct": -0.7718,
-      "ts": 1796763600
+      "price": 132.82,
+      "change": 2.96,
+      "pct": 2.2794,
+      "ts": 1796850000
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 284.55,
-      "change": -3.2,
-      "pct": -1.1121,
-      "ts": 1796763600
+      "price": 282.54,
+      "change": -2.01,
+      "pct": -0.7064,
+      "ts": 1796850000
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 29.71,
-      "change": 0.13,
-      "pct": 0.4395,
-      "ts": 1796763600
+      "price": 30.07,
+      "change": 0.36,
+      "pct": 1.2117,
+      "ts": 1796850000
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 665.88,
-      "change": 2.99,
-      "pct": 0.4511,
-      "ts": 1796763600
+      "price": 666.08,
+      "change": 0.2,
+      "pct": 0.03,
+      "ts": 1796850000
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 137.17,
-    "change": 1.7,
-    "pct": 1.2549,
-    "ts": 1796763600
+    "price": 137.22,
+    "change": 0.05,
+    "pct": 0.0365,
+    "ts": 1796850000
   },
-  "narrative": "Mixed tone (last session) — index held up by megacaps despite weak breadth. S&P closed +0.4%, 4/11 sectors higher. Comm Svcs led (+1.7%); Materials lagged (-1.1%). Your book: semis (SMH) -0.1%, INTC -0.5%, NVDA -0.8%.",
+  "narrative": "Risk-on tone (last session). S&P closed +0.1%, 5/11 sectors higher. Materials led (+1.3%); Health Care lagged (-0.7%). Your book: semis (SMH) +3.0%, INTC +4.0%, NVDA +2.3%.",
   "brief": {
-    "asof": "Dec 9, 2026, 12:39 AM ET",
+    "asof": "Dec 10, 2026, 3:51 AM ET",
     "session": "prior_close",
-    "picture": "Mixed tone (last session) — index held up by megacaps despite weak breadth. S&P closed +0.4%, 4/11 sectors higher. Comm Svcs led (+1.7%); Materials lagged (-1.1%).",
-    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +0.3%) over defensives (-0.5%) — a risk-on, growth-seeking tilt.",
-    "book": "Your book: semis (SMH) -0.1%, INTC -0.5%, NVDA -0.8%.",
+    "picture": "Risk-on tone (last session). S&P closed +0.1%, 5/11 sectors higher. Materials led (+1.3%); Health Care lagged (-0.7%).",
+    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +0.3%) over defensives (-0.3%) — a risk-on, growth-seeking tilt.",
+    "book": "Your book: semis (SMH) +3.0%, INTC +4.0%, NVDA +2.3%.",
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (-1.3% cumulative), semis -4.2%. On the week, Materials leads (+5.7%) and Technology trails (-1.3%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
+        "headline": "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
+        "headline": "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+        "headline": "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+        "headline": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+        "headline": "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
