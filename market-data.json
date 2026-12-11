@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-11T10:16:50.216Z",
-  "updated_label": "Dec 11, 2026, 5:16 AM ET",
+  "updated_utc": "2026-12-11T10:53:27.577Z",
+  "updated_label": "Dec 11, 2026, 5:53 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 797,
+  "quote_age_min": 833,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-off tone (last session). S&P closed -2.9%, 0/11 sectors higher. Staples led (-1.6%); Technology lagged (-4.1%). Your book: semis (SMH) -5.1%, INTC -7.4%, NVDA -5.5%.",
   "brief": {
-    "asof": "Dec 11, 2026, 5:16 AM ET",
+    "asof": "Dec 11, 2026, 5:53 AM ET",
     "session": "prior_close",
     "picture": "Risk-off tone (last session). S&P closed -2.9%, 0/11 sectors higher. Staples led (-1.6%); Technology lagged (-4.1%).",
     "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg -1.9%) over cyclicals (-2.8%) — a cautious, risk-off tilt.",
@@ -237,7 +237,7 @@
         "tag": "Your book"
       },
       {
-        "headline": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+        "headline": "AI stocks are getting hammered. Data center delays and power grid fears are why",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
