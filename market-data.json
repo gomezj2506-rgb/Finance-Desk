@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-12T10:33:14.586Z",
-  "updated_label": "Dec 12, 2026, 5:33 AM ET",
+  "updated_utc": "2026-12-12T11:00:23.828Z",
+  "updated_label": "Dec 12, 2026, 6:00 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 813,
+  "quote_age_min": 840,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-on tone (last session). S&P closed +0.3%, 6/11 sectors higher. Comm Svcs led (+1.3%); Energy lagged (-4.8%). Your book: semis (SMH) +3.3%, INTC +2.6%, NVDA +1.6%.",
   "brief": {
-    "asof": "Dec 12, 2026, 5:33 AM ET",
+    "asof": "Dec 12, 2026, 6:00 AM ET",
     "session": "prior_close",
     "picture": "Risk-on tone (last session). S&P closed +0.3%, 6/11 sectors higher. Comm Svcs led (+1.3%); Energy lagged (-4.8%).",
     "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg -0.2%) over defensives (-0.7%) — a risk-on, growth-seeking tilt.",
@@ -212,6 +212,12 @@
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (-1.3% cumulative), semis -4.2%. On the week, Materials leads (+5.7%) and Technology trails (-1.3%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
+      {
+        "headline": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
+        "tag": "Market"
+      },
       {
         "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
         "source": "Reuters",
@@ -222,12 +228,6 @@
         "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
         "tag": "Market"
       },
       {
