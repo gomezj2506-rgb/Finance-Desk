@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-11T10:53:27.577Z",
-  "updated_label": "Dec 11, 2026, 5:53 AM ET",
+  "updated_utc": "2026-12-12T10:33:14.586Z",
+  "updated_label": "Dec 12, 2026, 5:33 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 833,
+  "quote_age_min": 813,
   "stale": false,
   "source": "Finnhub",
   "indices": [
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 703.5,
-      "change": -21.25,
-      "pct": -2.932,
-      "ts": 1796936400
+      "price": 705.29,
+      "change": 1.79,
+      "pct": 0.2544,
+      "ts": 1797022800
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 632.6,
-      "change": -21.09,
-      "pct": -3.2263,
-      "ts": 1796936400
+      "price": 640.57,
+      "change": 7.97,
+      "pct": 1.2599,
+      "ts": 1797022800
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 491.58,
-      "change": -16.02,
-      "pct": -3.156,
-      "ts": 1796936400
+      "price": 490.21,
+      "change": -1.37,
+      "pct": -0.2787,
+      "ts": 1797022800
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 264.13,
-      "change": -8.31,
-      "pct": -3.0502,
-      "ts": 1796936400
+      "price": 263.25,
+      "change": -0.88,
+      "pct": -0.3332,
+      "ts": 1797022800
     }
   ],
   "sectors": [
@@ -46,198 +46,198 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 154.2,
-      "change": -6.67,
-      "pct": -4.1462,
-      "ts": 1796936400
+      "price": 156.07,
+      "change": 1.87,
+      "pct": 1.2127,
+      "ts": 1797022800
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 413.49,
-      "change": -22.27,
-      "pct": -5.1106,
-      "ts": 1796936400
+      "price": 427.03,
+      "change": 13.54,
+      "pct": 3.2746,
+      "ts": 1797022800
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 109.53,
-      "change": -1.81,
-      "pct": -1.6257,
-      "ts": 1796936400
+      "price": 110.98,
+      "change": 1.45,
+      "pct": 1.3238,
+      "ts": 1797022800
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 114.36,
-      "change": -2.35,
-      "pct": -2.0135,
-      "ts": 1796936400
+      "price": 115.27,
+      "change": 0.91,
+      "pct": 0.7957,
+      "ts": 1797022800
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 54.67,
-      "change": -1.53,
-      "pct": -2.7224,
-      "ts": 1796936400
+      "price": 54.31,
+      "change": -0.36,
+      "pct": -0.6585,
+      "ts": 1797022800
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 162.46,
-      "change": -6.12,
-      "pct": -3.6303,
-      "ts": 1796936400
+      "price": 163.53,
+      "change": 1.07,
+      "pct": 0.6586,
+      "ts": 1797022800
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 49.75,
-      "change": -2.03,
-      "pct": -3.9204,
-      "ts": 1796936400
+      "price": 49.86,
+      "change": 0.11,
+      "pct": 0.2211,
+      "ts": 1797022800
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 61.79,
-      "change": -1.03,
-      "pct": -1.6396,
-      "ts": 1796936400
+      "price": 58.82,
+      "change": -2.97,
+      "pct": -4.8066,
+      "ts": 1797022800
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 179.64,
-      "change": -4.17,
-      "pct": -2.2686,
-      "ts": 1796936400
+      "price": 179.46,
+      "change": -0.18,
+      "pct": -0.1002,
+      "ts": 1797022800
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 89.91,
-      "change": -1.48,
-      "pct": -1.6194,
-      "ts": 1796936400
+      "price": 89.28,
+      "change": -0.63,
+      "pct": -0.7007,
+      "ts": 1797022800
     },
     {
       "sym": "XLU",
       "name": "Utilities",
       "kind": "defensive",
-      "price": 42.88,
-      "change": -0.84,
-      "pct": -1.9213,
-      "ts": 1796936400
+      "price": 41.81,
+      "change": -1.07,
+      "pct": -2.4953,
+      "ts": 1797022800
     },
     {
       "sym": "XLRE",
       "name": "Real Estate",
       "kind": "defensive",
-      "price": 43.37,
-      "change": -0.83,
-      "pct": -1.8778,
-      "ts": 1796936400
+      "price": 43.57,
+      "change": 0.2,
+      "pct": 0.4611,
+      "ts": 1797022800
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 53.28,
-      "change": -4.27,
-      "pct": -7.4196,
-      "ts": 1796936400
+      "price": 54.65,
+      "change": 1.37,
+      "pct": 2.5713,
+      "ts": 1797022800
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 125.57,
-      "change": -7.25,
-      "pct": -5.4585,
-      "ts": 1796936400
+      "price": 127.53,
+      "change": 1.96,
+      "pct": 1.5609,
+      "ts": 1797022800
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 271.98,
-      "change": -10.56,
-      "pct": -3.7375,
-      "ts": 1796936400
+      "price": 268.85,
+      "change": -3.13,
+      "pct": -1.1508,
+      "ts": 1797022800
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 28.47,
-      "change": -1.6,
-      "pct": -5.3209,
-      "ts": 1796936400
+      "price": 28.67,
+      "change": 0.2,
+      "pct": 0.7025,
+      "ts": 1797022800
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 646.73,
-      "change": -19.35,
-      "pct": -2.9051,
-      "ts": 1796936400
+      "price": 648.43,
+      "change": 1.7,
+      "pct": 0.2629,
+      "ts": 1797022800
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 136.33,
-    "change": -0.89,
-    "pct": -0.6486,
-    "ts": 1796936400
+    "price": 128.87,
+    "change": -7.46,
+    "pct": -5.472,
+    "ts": 1797022800
   },
-  "narrative": "Risk-off tone (last session). S&P closed -2.9%, 0/11 sectors higher. Staples led (-1.6%); Technology lagged (-4.1%). Your book: semis (SMH) -5.1%, INTC -7.4%, NVDA -5.5%.",
+  "narrative": "Risk-on tone (last session). S&P closed +0.3%, 6/11 sectors higher. Comm Svcs led (+1.3%); Energy lagged (-4.8%). Your book: semis (SMH) +3.3%, INTC +2.6%, NVDA +1.6%.",
   "brief": {
-    "asof": "Dec 11, 2026, 5:53 AM ET",
+    "asof": "Dec 12, 2026, 5:33 AM ET",
     "session": "prior_close",
-    "picture": "Risk-off tone (last session). S&P closed -2.9%, 0/11 sectors higher. Staples led (-1.6%); Technology lagged (-4.1%).",
-    "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg -1.9%) over cyclicals (-2.8%) — a cautious, risk-off tilt.",
-    "book": "Your book: semis (SMH) -5.1%, INTC -7.4%, NVDA -5.5%.",
+    "picture": "Risk-on tone (last session). S&P closed +0.3%, 6/11 sectors higher. Comm Svcs led (+1.3%); Energy lagged (-4.8%).",
+    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg -0.2%) over defensives (-0.7%) — a risk-on, growth-seeking tilt.",
+    "book": "Your book: semis (SMH) +3.3%, INTC +2.6%, NVDA +1.6%.",
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (-1.3% cumulative), semis -4.2%. On the week, Materials leads (+5.7%) and Technology trails (-1.3%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-        "tag": "Market"
-      },
-      {
-        "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+        "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
+        "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Is Intel (INTC) Expensive On Its AI Data Collaboration News?",
+        "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+        "tag": "Market"
+      },
+      {
+        "headline": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+        "headline": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
