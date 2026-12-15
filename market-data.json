@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-15T14:58:45.273Z",
-  "updated_label": "Dec 15, 2026, 9:58 AM ET",
+  "updated_utc": "2026-12-15T15:22:41.297Z",
+  "updated_label": "Dec 15, 2026, 10:22 AM ET",
   "session": "intraday",
   "stamp_prefix": "DURING SESSION ·",
   "status_pill": "LIVE",
@@ -11,34 +11,34 @@
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 698,
-      "change": 0.57,
-      "pct": 0.0817,
-      "ts": 1797346703
+      "price": 696.35,
+      "change": -1.08,
+      "pct": -0.1549,
+      "ts": 1797348135
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 633.89,
-      "change": 2.09,
-      "pct": 0.3308,
-      "ts": 1797346703
+      "price": 634.04,
+      "change": 2.24,
+      "pct": 0.3545,
+      "ts": 1797348135
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 484,
-      "change": -1.31,
-      "pct": -0.2699,
-      "ts": 1797346703
+      "price": 482.42,
+      "change": -2.89,
+      "pct": -0.5955,
+      "ts": 1797348133
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 260.42,
-      "change": -0.5,
-      "pct": -0.1916,
-      "ts": 1797346703
+      "price": 259.33,
+      "change": -1.59,
+      "pct": -0.6094,
+      "ts": 1797348135
     }
   ],
   "sectors": [
@@ -46,169 +46,169 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 153.33,
-      "change": 0.14,
-      "pct": 0.0914,
-      "ts": 1797346702
+      "price": 153.51,
+      "change": 0.32,
+      "pct": 0.2089,
+      "ts": 1797348134
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 415.74,
-      "change": 0.86,
-      "pct": 0.2073,
-      "ts": 1797346702
+      "price": 415.42,
+      "change": 0.54,
+      "pct": 0.1302,
+      "ts": 1797348133
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 109.47,
-      "change": 0.62,
-      "pct": 0.5696,
-      "ts": 1797346702
+      "price": 109,
+      "change": 0.15,
+      "pct": 0.1378,
+      "ts": 1797348126
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 116,
-      "change": 0.57,
-      "pct": 0.4938,
-      "ts": 1797346702
+      "price": 115.52,
+      "change": 0.09,
+      "pct": 0.078,
+      "ts": 1797348135
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 53.46,
-      "change": -0.2,
-      "pct": -0.3727,
-      "ts": 1797346702
+      "price": 53.22,
+      "change": -0.44,
+      "pct": -0.82,
+      "ts": 1797348131
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 162.33,
-      "change": 0.18,
-      "pct": 0.111,
-      "ts": 1797346701
+      "price": 161.51,
+      "change": -0.64,
+      "pct": -0.3947,
+      "ts": 1797348134
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 49.08,
-      "change": -0.02,
-      "pct": -0.0407,
-      "ts": 1797346703
+      "price": 48.83,
+      "change": -0.27,
+      "pct": -0.5499,
+      "ts": 1797348134
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 58.32,
-      "change": 0.04,
-      "pct": 0.0686,
-      "ts": 1797346702
+      "price": 57.9,
+      "change": -0.38,
+      "pct": -0.652,
+      "ts": 1797348132
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 177.09,
-      "change": -1.31,
-      "pct": -0.7343,
-      "ts": 1797346702
+      "price": 177.12,
+      "change": -1.28,
+      "pct": -0.7175,
+      "ts": 1797348135
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 89.1,
-      "change": 0.05,
-      "pct": 0.0561,
-      "ts": 1797346702
+      "price": 88.81,
+      "change": -0.24,
+      "pct": -0.2695,
+      "ts": 1797348135
     },
     {
       "sym": "XLU",
       "name": "Utilities",
       "kind": "defensive",
-      "price": 42.57,
-      "change": 0.42,
-      "pct": 0.9964,
-      "ts": 1797346703
+      "price": 42.27,
+      "change": 0.12,
+      "pct": 0.2847,
+      "ts": 1797348134
     },
     {
       "sym": "XLRE",
       "name": "Real Estate",
       "kind": "defensive",
-      "price": 43.97,
-      "change": 0.43,
-      "pct": 0.9876,
-      "ts": 1797346698
+      "price": 43.83,
+      "change": 0.29,
+      "pct": 0.6661,
+      "ts": 1797348128
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 51.9,
-      "change": 0.04,
-      "pct": 0.0771,
-      "ts": 1797346703
+      "price": 52,
+      "change": 0.14,
+      "pct": 0.27,
+      "ts": 1797348135
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 122.26,
-      "change": -1.36,
-      "pct": -1.1001,
-      "ts": 1797346703
+      "price": 121.32,
+      "change": -2.3,
+      "pct": -1.8605,
+      "ts": 1797348135
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 267.57,
-      "change": 0.98,
-      "pct": 0.3676,
-      "ts": 1797346703
+      "price": 266.8,
+      "change": 0.21,
+      "pct": 0.0788,
+      "ts": 1797348135
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 28.75,
-      "change": 0.03,
-      "pct": 0.1045,
-      "ts": 1797346702
+      "price": 28.57,
+      "change": -0.15,
+      "pct": -0.5223,
+      "ts": 1797348131
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 641.57,
-      "change": 0.55,
-      "pct": 0.0858,
-      "ts": 1797346703
+      "price": 640,
+      "change": -1.02,
+      "pct": -0.1591,
+      "ts": 1797348135
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 128.89,
-    "change": -0.68,
-    "pct": -0.5248,
-    "ts": 1797346703
+    "price": 128.23,
+    "change": -1.34,
+    "pct": -1.0342,
+    "ts": 1797348077
   },
-  "narrative": "Mixed tape. S&P trading +0.1%, 8/11 sectors higher. Utilities led (+1.0%); Health Care lagged (-0.7%). Your book: semis (SMH) +0.2%, INTC +0.1%, NVDA -1.1%.",
+  "narrative": "Mixed tape. S&P trading -0.2%, 5/11 sectors higher. Real Estate led (+0.7%); Financials lagged (-0.8%). Your book: semis (SMH) +0.1%, INTC +0.3%, NVDA -1.9%.",
   "brief": {
-    "asof": "Dec 15, 2026, 9:58 AM ET",
+    "asof": "Dec 15, 2026, 10:22 AM ET",
     "session": "intraday",
-    "picture": "Mixed tape. S&P trading +0.1%, 8/11 sectors higher. Utilities led (+1.0%); Health Care lagged (-0.7%).",
-    "rotation": "No clear defensive/cyclical rotation — cyclicals +0.1% vs defensives +0.3%, roughly balanced.",
-    "book": "Your book: semis (SMH) +0.2%, INTC +0.1%, NVDA -1.1%.",
+    "picture": "Mixed tape. S&P trading -0.2%, 5/11 sectors higher. Real Estate led (+0.7%); Financials lagged (-0.8%).",
+    "rotation": "No clear defensive/cyclical rotation — cyclicals -0.3% vs defensives -0.0%, roughly balanced.",
+    "book": "Your book: semis (SMH) +0.1%, INTC +0.3%, NVDA -1.9%.",
     "week": "Past 5 sessions: Technology closed lower in 3 of 5 (-1.3% cumulative), semis -4.2%. On the week, Materials leads (+5.7%) and Technology trails (-1.3%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
