@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-16T09:12:32.929Z",
-  "updated_label": "Dec 16, 2026, 4:12 AM ET",
+  "updated_utc": "2026-12-16T09:29:25.043Z",
+  "updated_label": "Dec 16, 2026, 4:29 AM ET",
   "session": "prior_close",
   "stamp_prefix": "LAST CLOSE ·",
   "status_pill": "LAST CLOSE",
-  "quote_age_min": 733,
+  "quote_age_min": 749,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-off tone (last session). S&P closed -1.3%, 0/11 sectors higher. Real Estate led (-0.1%); Energy lagged (-2.3%). Your book: semis (SMH) -1.3%, INTC -1.0%, NVDA -3.6%.",
   "brief": {
-    "asof": "Dec 16, 2026, 4:12 AM ET",
+    "asof": "Dec 16, 2026, 4:29 AM ET",
     "session": "prior_close",
     "picture": "Risk-off tone (last session). S&P closed -1.3%, 0/11 sectors higher. Real Estate led (-0.1%); Energy lagged (-2.3%).",
     "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg -0.8%) over cyclicals (-1.6%) — a cautious, risk-off tilt.",
