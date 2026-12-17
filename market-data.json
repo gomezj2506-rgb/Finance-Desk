@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-17T01:46:04.747Z",
-  "updated_label": "Dec 16, 2026, 8:46 PM ET",
+  "updated_utc": "2026-12-17T23:39:03.699Z",
+  "updated_label": "Dec 17, 2026, 6:39 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 286,
+  "quote_age_min": 159,
   "stale": false,
   "source": "Finnhub",
   "indices": [
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 696.15,
-      "change": 7.58,
-      "pct": 1.1008,
-      "ts": 1797454800
+      "price": 719.14,
+      "change": 22.99,
+      "pct": 3.3024,
+      "ts": 1797541200
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 638.94,
-      "change": 12.41,
-      "pct": 1.9808,
-      "ts": 1797454800
+      "price": 667.39,
+      "change": 28.45,
+      "pct": 4.4527,
+      "ts": 1797541200
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 479.43,
-      "change": 1.87,
-      "pct": 0.3916,
-      "ts": 1797454800
+      "price": 490.23,
+      "change": 10.8,
+      "pct": 2.2527,
+      "ts": 1797541200
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 258.54,
-      "change": 1.97,
-      "pct": 0.7678,
-      "ts": 1797454800
+      "price": 264.92,
+      "change": 6.38,
+      "pct": 2.4677,
+      "ts": 1797541200
     }
   ],
   "sectors": [
@@ -46,198 +46,198 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 156.54,
-      "change": 4.54,
-      "pct": 2.9868,
-      "ts": 1797454800
+      "price": 165.48,
+      "change": 8.94,
+      "pct": 5.711,
+      "ts": 1797541200
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 432.29,
-      "change": 22.71,
-      "pct": 5.5447,
-      "ts": 1797454800
+      "price": 468.28,
+      "change": 35.99,
+      "pct": 8.3254,
+      "ts": 1797541200
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 108.8,
-      "change": 0.79,
-      "pct": 0.7314,
-      "ts": 1797454800
+      "price": 111.12,
+      "change": 2.32,
+      "pct": 2.1324,
+      "ts": 1797541200
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 113.33,
-      "change": -0.33,
-      "pct": -0.2903,
-      "ts": 1797454800
+      "price": 115.36,
+      "change": 2.03,
+      "pct": 1.7912,
+      "ts": 1797541200
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 53.17,
-      "change": 0.36,
-      "pct": 0.6817,
-      "ts": 1797454800
+      "price": 54.25,
+      "change": 1.08,
+      "pct": 2.0312,
+      "ts": 1797541200
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 160.12,
-      "change": 0.93,
-      "pct": 0.5842,
-      "ts": 1797454800
+      "price": 163.64,
+      "change": 3.52,
+      "pct": 2.1984,
+      "ts": 1797541200
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 47.94,
-      "change": -0.06,
-      "pct": -0.125,
-      "ts": 1797454800
+      "price": 48.47,
+      "change": 0.53,
+      "pct": 1.1055,
+      "ts": 1797541200
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 57.19,
-      "change": 0.23,
-      "pct": 0.4038,
-      "ts": 1797454800
+      "price": 58.69,
+      "change": 1.5,
+      "pct": 2.6228,
+      "ts": 1797541200
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 176.34,
-      "change": 0.45,
-      "pct": 0.2558,
-      "ts": 1797454800
+      "price": 177.8,
+      "change": 1.46,
+      "pct": 0.8279,
+      "ts": 1797541200
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 87.72,
-      "change": -0.18,
-      "pct": -0.2048,
-      "ts": 1797454800
+      "price": 88.02,
+      "change": 0.3,
+      "pct": 0.342,
+      "ts": 1797541200
     },
     {
       "sym": "XLU",
       "name": "Utilities",
       "kind": "defensive",
-      "price": 41.96,
-      "change": 0.07,
-      "pct": 0.1671,
-      "ts": 1797454800
+      "price": 42.72,
+      "change": 0.76,
+      "pct": 1.8112,
+      "ts": 1797541200
     },
     {
       "sym": "XLRE",
       "name": "Real Estate",
       "kind": "defensive",
-      "price": 43.76,
-      "change": 0.25,
-      "pct": 0.5746,
-      "ts": 1797454800
+      "price": 44.21,
+      "change": 0.45,
+      "pct": 1.0283,
+      "ts": 1797541200
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 53.65,
-      "change": 2.33,
-      "pct": 4.5401,
-      "ts": 1797454800
+      "price": 58.59,
+      "change": 4.94,
+      "pct": 9.2078,
+      "ts": 1797541200
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 123.28,
-      "change": 4.06,
-      "pct": 3.4055,
-      "ts": 1797454800
+      "price": 137.77,
+      "change": 14.49,
+      "pct": 11.7537,
+      "ts": 1797541200
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 266,
-      "change": 3.43,
-      "pct": 1.3063,
-      "ts": 1797454800
+      "price": 279.92,
+      "change": 13.92,
+      "pct": 5.2331,
+      "ts": 1797541200
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 28.65,
-      "change": 0.04,
-      "pct": 0.1398,
-      "ts": 1797454800
+      "price": 30.09,
+      "change": 1.44,
+      "pct": 5.0262,
+      "ts": 1797541200
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 639.83,
-      "change": 6.81,
-      "pct": 1.0758,
-      "ts": 1797454800
+      "price": 660.95,
+      "change": 21.12,
+      "pct": 3.3009,
+      "ts": 1797541200
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 132.34,
-    "change": 4.95,
-    "pct": 3.8857,
-    "ts": 1797454800
+    "price": 136.02,
+    "change": 3.68,
+    "pct": 2.7807,
+    "ts": 1797541200
   },
-  "narrative": "Risk-on tone. S&P closed +1.1%, 8/11 sectors higher. Technology led (+3.0%); Cons Disc lagged (-0.3%). Your book: semis (SMH) +5.5%, INTC +4.5%, NVDA +3.4%.",
+  "narrative": "Risk-on tone. S&P closed +3.3%, 11/11 sectors higher. Technology led (+5.7%); Staples lagged (+0.3%). Your book: semis (SMH) +8.3%, INTC +9.2%, NVDA +11.8%.",
   "brief": {
-    "asof": "Dec 16, 2026, 8:46 PM ET",
+    "asof": "Dec 17, 2026, 6:39 PM ET",
     "session": "close",
-    "picture": "Risk-on tone. S&P closed +1.1%, 8/11 sectors higher. Technology led (+3.0%); Cons Disc lagged (-0.3%).",
-    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +0.7%) over defensives (+0.2%) — a risk-on, growth-seeking tilt.",
-    "book": "Your book: semis (SMH) +5.5%, INTC +4.5%, NVDA +3.4%.",
-    "week": "Past 5 sessions: Technology closed lower in 2 of 5 (+2.5% cumulative), semis +2.2%. On the week, Comm Svcs leads (+4.8%) and Utilities trails (-0.6%).",
+    "picture": "Risk-on tone. S&P closed +3.3%, 11/11 sectors higher. Technology led (+5.7%); Staples lagged (+0.3%).",
+    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +2.5%) over defensives (+1.0%) — a risk-on, growth-seeking tilt.",
+    "book": "Your book: semis (SMH) +8.3%, INTC +9.2%, NVDA +11.8%.",
+    "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+9.3% cumulative), semis +11.8%. On the week, Technology leads (+9.3%) and Utilities trails (+0.7%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+        "headline": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+        "tag": "Market"
+      },
+      {
+        "headline": "Micron beats on earnings as revenue more than quadruples",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "tag": "Market"
+      },
+      {
+        "headline": "Reuters | Breaking International News & Views - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Senate passes bill banning Chinese automakers in U.S.",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-        "tag": "Market"
-      },
-      {
-        "headline": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-        "tag": "Market"
-      },
-      {
-        "headline": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+        "headline": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+        "headline": "Arqit Quantum Inc. Q4 2026 Earnings Call Summary",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
