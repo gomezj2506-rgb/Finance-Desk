@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-18T00:28:59.610Z",
-  "updated_label": "Dec 17, 2026, 7:28 PM ET",
+  "updated_utc": "2026-12-18T23:43:37.848Z",
+  "updated_label": "Dec 18, 2026, 6:43 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 209,
+  "quote_age_min": 164,
   "stale": false,
   "source": "Finnhub",
   "indices": [
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "price": 719.14,
-      "change": 22.99,
-      "pct": 3.3024,
-      "ts": 1797541200
+      "price": 727.39,
+      "change": 8.25,
+      "pct": 1.1472,
+      "ts": 1797627600
     },
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "price": 667.39,
-      "change": 28.45,
-      "pct": 4.4527,
-      "ts": 1797541200
+      "price": 677.9,
+      "change": 10.51,
+      "pct": 1.5748,
+      "ts": 1797627600
     },
     {
       "sym": "DIA",
       "name": "Dow Jones",
-      "price": 490.23,
-      "change": 10.8,
-      "pct": 2.2527,
-      "ts": 1797541200
+      "price": 495.34,
+      "change": 5.11,
+      "pct": 1.0424,
+      "ts": 1797627600
     },
     {
       "sym": "IWM",
       "name": "Russell 2000",
-      "price": 264.92,
-      "change": 6.38,
-      "pct": 2.4677,
-      "ts": 1797541200
+      "price": 266.81,
+      "change": 1.89,
+      "pct": 0.7134,
+      "ts": 1797627600
     }
   ],
   "sectors": [
@@ -46,198 +46,198 @@
       "sym": "XLK",
       "name": "Technology",
       "kind": "cyclical",
-      "price": 165.48,
-      "change": 8.94,
-      "pct": 5.711,
-      "ts": 1797541200
+      "price": 168.27,
+      "change": 2.79,
+      "pct": 1.686,
+      "ts": 1797627600
     },
     {
       "sym": "SMH",
       "name": "Semiconductors",
       "kind": "cyclical",
       "theme": true,
-      "price": 468.28,
-      "change": 35.99,
-      "pct": 8.3254,
-      "ts": 1797541200
+      "price": 470.61,
+      "change": 2.33,
+      "pct": 0.4976,
+      "ts": 1797627600
     },
     {
       "sym": "XLC",
       "name": "Comm Svcs",
       "kind": "cyclical",
-      "price": 111.12,
-      "change": 2.32,
-      "pct": 2.1324,
-      "ts": 1797541200
+      "price": 113.99,
+      "change": 2.87,
+      "pct": 2.5828,
+      "ts": 1797627600
     },
     {
       "sym": "XLY",
       "name": "Cons Disc",
       "kind": "cyclical",
-      "price": 115.36,
-      "change": 2.03,
-      "pct": 1.7912,
-      "ts": 1797541200
+      "price": 117.67,
+      "change": 2.31,
+      "pct": 2.0024,
+      "ts": 1797627600
     },
     {
       "sym": "XLF",
       "name": "Financials",
       "kind": "cyclical",
-      "price": 54.25,
-      "change": 1.08,
-      "pct": 2.0312,
-      "ts": 1797541200
+      "price": 54.91,
+      "change": 0.66,
+      "pct": 1.2166,
+      "ts": 1797627600
     },
     {
       "sym": "XLI",
       "name": "Industrials",
       "kind": "cyclical",
-      "price": 163.64,
-      "change": 3.52,
-      "pct": 2.1984,
-      "ts": 1797541200
+      "price": 165.98,
+      "change": 2.34,
+      "pct": 1.43,
+      "ts": 1797627600
     },
     {
       "sym": "XLB",
       "name": "Materials",
       "kind": "cyclical",
-      "price": 48.47,
-      "change": 0.53,
-      "pct": 1.1055,
-      "ts": 1797541200
+      "price": 48.96,
+      "change": 0.49,
+      "pct": 1.0109,
+      "ts": 1797627600
     },
     {
       "sym": "XLE",
       "name": "Energy",
       "kind": "cyclical",
-      "price": 58.69,
-      "change": 1.5,
-      "pct": 2.6228,
-      "ts": 1797541200
+      "price": 60.05,
+      "change": 1.36,
+      "pct": 2.3173,
+      "ts": 1797627600
     },
     {
       "sym": "XLV",
       "name": "Health Care",
       "kind": "defensive",
-      "price": 177.8,
-      "change": 1.46,
-      "pct": 0.8279,
-      "ts": 1797541200
+      "price": 178.04,
+      "change": 0.24,
+      "pct": 0.135,
+      "ts": 1797627600
     },
     {
       "sym": "XLP",
       "name": "Staples",
       "kind": "defensive",
-      "price": 88.02,
-      "change": 0.3,
-      "pct": 0.342,
-      "ts": 1797541200
+      "price": 89.14,
+      "change": 1.12,
+      "pct": 1.2724,
+      "ts": 1797627600
     },
     {
       "sym": "XLU",
       "name": "Utilities",
       "kind": "defensive",
-      "price": 42.72,
-      "change": 0.76,
-      "pct": 1.8112,
-      "ts": 1797541200
+      "price": 42.97,
+      "change": 0.25,
+      "pct": 0.5852,
+      "ts": 1797627600
     },
     {
       "sym": "XLRE",
       "name": "Real Estate",
       "kind": "defensive",
-      "price": 44.21,
-      "change": 0.45,
-      "pct": 1.0283,
-      "ts": 1797541200
+      "price": 44.3,
+      "change": 0.09,
+      "pct": 0.2036,
+      "ts": 1797627600
     }
   ],
   "holdings": [
     {
       "sym": "INTC",
       "name": "Intel",
-      "price": 58.59,
-      "change": 4.94,
-      "pct": 9.2078,
-      "ts": 1797541200
+      "price": 58.8,
+      "change": 0.21,
+      "pct": 0.3584,
+      "ts": 1797627600
     },
     {
       "sym": "NVDA",
       "name": "Nvidia",
-      "price": 137.77,
-      "change": 14.49,
-      "pct": 11.7537,
-      "ts": 1797541200
+      "price": 141.22,
+      "change": 3.45,
+      "pct": 2.5042,
+      "ts": 1797627600
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "price": 279.92,
-      "change": 13.92,
-      "pct": 5.2331,
-      "ts": 1797541200
+      "price": 282.49,
+      "change": 2.57,
+      "pct": 0.9181,
+      "ts": 1797627600
     },
     {
       "sym": "URA",
       "name": "Uranium ETF",
-      "price": 30.09,
-      "change": 1.44,
-      "pct": 5.0262,
-      "ts": 1797541200
+      "price": 30.29,
+      "change": 0.2,
+      "pct": 0.6647,
+      "ts": 1797627600
     },
     {
       "sym": "VOO",
       "name": "S&P 500 ETF",
-      "price": 660.95,
-      "change": 21.12,
-      "pct": 3.3009,
-      "ts": 1797541200
+      "price": 670.7,
+      "change": 9.75,
+      "pct": 1.4751,
+      "ts": 1797627600
     }
   ],
   "oil": {
     "sym": "USO",
     "name": "Oil (USO)",
-    "price": 136.02,
-    "change": 3.68,
-    "pct": 2.7807,
-    "ts": 1797541200
+    "price": 136.62,
+    "change": 0.6,
+    "pct": 0.4411,
+    "ts": 1797627600
   },
-  "narrative": "Risk-on tone. S&P closed +3.3%, 11/11 sectors higher. Technology led (+5.7%); Staples lagged (+0.3%). Your book: semis (SMH) +8.3%, INTC +9.2%, NVDA +11.8%.",
+  "narrative": "Risk-on tone. S&P closed +1.1%, 11/11 sectors higher. Comm Svcs led (+2.6%); Health Care lagged (+0.1%). Your book: semis (SMH) +0.5%, INTC +0.4%, NVDA +2.5%.",
   "brief": {
-    "asof": "Dec 17, 2026, 7:28 PM ET",
+    "asof": "Dec 18, 2026, 6:43 PM ET",
     "session": "close",
-    "picture": "Risk-on tone. S&P closed +3.3%, 11/11 sectors higher. Technology led (+5.7%); Staples lagged (+0.3%).",
-    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +2.5%) over defensives (+1.0%) — a risk-on, growth-seeking tilt.",
-    "book": "Your book: semis (SMH) +8.3%, INTC +9.2%, NVDA +11.8%.",
-    "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+9.3% cumulative), semis +11.8%. On the week, Technology leads (+9.3%) and Utilities trails (+0.7%).",
+    "picture": "Risk-on tone. S&P closed +1.1%, 11/11 sectors higher. Comm Svcs led (+2.6%); Health Care lagged (+0.1%).",
+    "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +1.7%) over defensives (+0.5%) — a risk-on, growth-seeking tilt.",
+    "book": "Your book: semis (SMH) +0.5%, INTC +0.4%, NVDA +2.5%.",
+    "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+8.1% cumulative), semis +7.8%. On the week, Technology leads (+8.1%) and Utilities trails (+1.0%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+        "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+        "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
         "tag": "Market"
       },
       {
-        "headline": "Micron beats on earnings as revenue more than quadruples",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "tag": "Market"
-      },
-      {
-        "headline": "Reuters | Breaking International News & Views - Reuters",
+        "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+        "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+        "tag": "Market"
+      },
+      {
+        "headline": "Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Is Nvidia Stock a Bargain or a Falling Knife?",
+        "headline": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
