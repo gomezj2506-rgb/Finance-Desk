@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-17T23:39:03.699Z",
-  "updated_label": "Dec 17, 2026, 6:39 PM ET",
+  "updated_utc": "2026-12-18T00:28:59.610Z",
+  "updated_label": "Dec 17, 2026, 7:28 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 159,
+  "quote_age_min": 209,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-on tone. S&P closed +3.3%, 11/11 sectors higher. Technology led (+5.7%); Staples lagged (+0.3%). Your book: semis (SMH) +8.3%, INTC +9.2%, NVDA +11.8%.",
   "brief": {
-    "asof": "Dec 17, 2026, 6:39 PM ET",
+    "asof": "Dec 17, 2026, 7:28 PM ET",
     "session": "close",
     "picture": "Risk-on tone. S&P closed +3.3%, 11/11 sectors higher. Technology led (+5.7%); Staples lagged (+0.3%).",
     "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +2.5%) over defensives (+1.0%) — a risk-on, growth-seeking tilt.",
@@ -231,13 +231,13 @@
         "tag": "Market"
       },
       {
-        "headline": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
+        "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Arqit Quantum Inc. Q4 2026 Earnings Call Summary",
+        "headline": "Is Nvidia Stock a Bargain or a Falling Knife?",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
