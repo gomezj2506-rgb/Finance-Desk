@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-18T23:43:37.848Z",
-  "updated_label": "Dec 18, 2026, 6:43 PM ET",
+  "updated_utc": "2026-12-19T00:24:33.771Z",
+  "updated_label": "Dec 18, 2026, 7:24 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 164,
+  "quote_age_min": 205,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-on tone. S&P closed +1.1%, 11/11 sectors higher. Comm Svcs led (+2.6%); Health Care lagged (+0.1%). Your book: semis (SMH) +0.5%, INTC +0.4%, NVDA +2.5%.",
   "brief": {
-    "asof": "Dec 18, 2026, 6:43 PM ET",
+    "asof": "Dec 18, 2026, 7:24 PM ET",
     "session": "close",
     "picture": "Risk-on tone. S&P closed +1.1%, 11/11 sectors higher. Comm Svcs led (+2.6%); Health Care lagged (+0.1%).",
     "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +1.7%) over defensives (+0.5%) — a risk-on, growth-seeking tilt.",
@@ -231,13 +231,13 @@
         "tag": "Market"
       },
       {
-        "headline": "Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026",
+        "headline": "What Intel (INTC) Told UBS About Server Chip Demand",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+        "headline": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
