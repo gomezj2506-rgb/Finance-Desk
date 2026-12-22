@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-22T02:10:30.171Z",
-  "updated_label": "Dec 21, 2026, 9:10 PM ET",
+  "updated_utc": "2026-12-22T02:39:30.637Z",
+  "updated_label": "Dec 21, 2026, 9:39 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 311,
+  "quote_age_min": 340,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-on tone. S&P closed +0.6%, 5/11 sectors higher. Comm Svcs led (+1.1%); Staples lagged (-2.1%). Your book: semis (SMH) -1.0%, INTC +0.7%, NVDA +0.2%.",
   "brief": {
-    "asof": "Dec 21, 2026, 9:10 PM ET",
+    "asof": "Dec 21, 2026, 9:39 PM ET",
     "session": "close",
     "picture": "Risk-on tone. S&P closed +0.6%, 5/11 sectors higher. Comm Svcs led (+1.1%); Staples lagged (-2.1%).",
     "rotation": "Money leaned toward cyclicals (Tech/Financials/Industrials/Energy avg +0.3%) over defensives (-0.8%) — a risk-on, growth-seeking tilt.",
@@ -237,7 +237,7 @@
         "tag": "Your book"
       },
       {
-        "headline": "Why Mineralys Therapeutics Zoomed More Than 8% Higher Today",
+        "headline": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
