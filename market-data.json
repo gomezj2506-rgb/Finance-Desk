@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-23T00:30:33.825Z",
-  "updated_label": "Dec 22, 2026, 7:30 PM ET",
+  "updated_utc": "2026-12-23T01:18:24.308Z",
+  "updated_label": "Dec 22, 2026, 8:18 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 211,
+  "quote_age_min": 258,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Mixed tone — positive breadth masked by megacap weakness. S&P closed -0.4%, 9/11 sectors higher. Energy led (+1.5%); Technology lagged (-2.3%). Your book: semis (SMH) -4.7%, INTC -3.9%, NVDA -4.6%.",
   "brief": {
-    "asof": "Dec 22, 2026, 7:30 PM ET",
+    "asof": "Dec 22, 2026, 8:18 PM ET",
     "session": "close",
     "picture": "Mixed tone — positive breadth masked by megacap weakness. S&P closed -0.4%, 9/11 sectors higher. Energy led (+1.5%); Technology lagged (-2.3%).",
     "rotation": "Money leaned toward defensives (Staples/Utilities/Health/Real Estate avg +0.6%) over cyclicals (+0.1%) — a cautious, risk-off tilt.",
@@ -212,6 +212,12 @@
     "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+8.4% cumulative), semis +8.4%. On the week, Technology leads (+8.4%) and Staples trails (+0.1%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
+      {
+        "headline": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+        "tag": "Market"
+      },
       {
         "headline": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
         "source": "CNBC",
@@ -222,12 +228,6 @@
         "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
         "tag": "Market"
       },
       {
