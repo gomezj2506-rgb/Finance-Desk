@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-25T01:16:17.346Z",
-  "updated_label": "Dec 24, 2026, 8:16 PM ET",
+  "updated_utc": "2026-12-26T00:03:19.289Z",
+  "updated_label": "Dec 25, 2026, 7:03 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 256,
+  "quote_age_min": 1623,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,40 +204,40 @@
   },
   "narrative": "Risk-on tone. S&P closed +0.8%, 11/11 sectors higher. Comm Svcs led (+1.2%); Technology lagged (+0.4%). Your book: semis (SMH) -0.7%, INTC -1.6%, NVDA +0.7%.",
   "brief": {
-    "asof": "Dec 24, 2026, 8:16 PM ET",
+    "asof": "Dec 25, 2026, 7:03 PM ET",
     "session": "close",
     "picture": "Risk-on tone. S&P closed +0.8%, 11/11 sectors higher. Comm Svcs led (+1.2%); Technology lagged (+0.4%).",
     "rotation": "No clear defensive/cyclical rotation — cyclicals +0.8% vs defensives +0.9%, roughly balanced.",
     "book": "Your book: semis (SMH) -0.7%, INTC -1.6%, NVDA +0.7%.",
-    "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+1.3% cumulative), semis -4.2%. On the week, Comm Svcs leads (+6.2%) and Staples trails (+1.1%).",
+    "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+0.0% cumulative), semis -5.3%. On the week, Comm Svcs leads (+4.8%) and Technology trails (+0.0%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+        "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
+        "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+        "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+        "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+        "headline": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
