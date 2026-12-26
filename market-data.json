@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-26T00:03:19.289Z",
-  "updated_label": "Dec 25, 2026, 7:03 PM ET",
+  "updated_utc": "2026-12-26T01:06:00.693Z",
+  "updated_label": "Dec 25, 2026, 8:06 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 1623,
+  "quote_age_min": 1686,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-on tone. S&P closed +0.8%, 11/11 sectors higher. Comm Svcs led (+1.2%); Technology lagged (+0.4%). Your book: semis (SMH) -0.7%, INTC -1.6%, NVDA +0.7%.",
   "brief": {
-    "asof": "Dec 25, 2026, 7:03 PM ET",
+    "asof": "Dec 25, 2026, 8:06 PM ET",
     "session": "close",
     "picture": "Risk-on tone. S&P closed +0.8%, 11/11 sectors higher. Comm Svcs led (+1.2%); Technology lagged (+0.4%).",
     "rotation": "No clear defensive/cyclical rotation — cyclicals +0.8% vs defensives +0.9%, roughly balanced.",
@@ -212,6 +212,12 @@
     "week": "Past 5 sessions: Technology closed lower in 1 of 5 (+0.0% cumulative), semis -5.3%. On the week, Comm Svcs leads (+4.8%) and Technology trails (+0.0%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
+      {
+        "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+        "tag": "Market"
+      },
       {
         "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
         "source": "Reuters",
@@ -225,19 +231,13 @@
         "tag": "Market"
       },
       {
-        "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-        "tag": "Market"
-      },
-      {
         "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+        "headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
