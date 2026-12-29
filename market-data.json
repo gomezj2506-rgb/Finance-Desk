@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-29T02:59:14.580Z",
-  "updated_label": "Dec 28, 2026, 9:59 PM ET",
+  "updated_utc": "2026-12-29T03:39:15.797Z",
+  "updated_label": "Dec 28, 2026, 10:39 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 359,
+  "quote_age_min": 399,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Mixed tone. S&P closed -0.2%, 3/11 sectors higher. Energy led (+0.4%); Comm Svcs lagged (-0.9%). Your book: semis (SMH) +0.7%, INTC +2.4%, NVDA +0.0%.",
   "brief": {
-    "asof": "Dec 28, 2026, 9:59 PM ET",
+    "asof": "Dec 28, 2026, 10:39 PM ET",
     "session": "close",
     "picture": "Mixed tone. S&P closed -0.2%, 3/11 sectors higher. Energy led (+0.4%); Comm Svcs lagged (-0.9%).",
     "rotation": "No clear defensive/cyclical rotation — cyclicals -0.1% vs defensives +0.0%, roughly balanced.",
@@ -219,15 +219,15 @@
         "tag": "Market"
       },
       {
-        "headline": "US prepared for Cuba retaliation that never came - Reuters",
+        "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+        "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
         "tag": "Market"
       },
       {
