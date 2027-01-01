@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2027-01-01T01:25:18.461Z",
-  "updated_label": "Dec 31, 2026, 8:25 PM ET",
+  "updated_utc": "2027-01-01T01:53:26.130Z",
+  "updated_label": "Dec 31, 2026, 8:53 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 265,
+  "quote_age_min": 293,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-off tone. S&P closed -0.8%, 1/11 sectors higher. Energy led (+0.1%); Industrials lagged (-1.5%). Your book: semis (SMH) -1.4%, INTC -1.9%, NVDA -1.3%.",
   "brief": {
-    "asof": "Dec 31, 2026, 8:25 PM ET",
+    "asof": "Dec 31, 2026, 8:53 PM ET",
     "session": "close",
     "picture": "Risk-off tone. S&P closed -0.8%, 1/11 sectors higher. Energy led (+0.1%); Industrials lagged (-1.5%).",
     "rotation": "No clear defensive/cyclical rotation — cyclicals -0.8% vs defensives -0.8%, roughly balanced.",
@@ -213,21 +213,21 @@
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
+        "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+        "tag": "Market"
+      },
+      {
+        "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "tag": "Market"
+      },
+      {
         "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
-        "tag": "Market"
-      },
-      {
-        "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
         "tag": "Market"
       },
       {
