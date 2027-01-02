@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2027-01-01T01:53:26.130Z",
-  "updated_label": "Dec 31, 2026, 8:53 PM ET",
+  "updated_utc": "2027-01-02T01:13:17.662Z",
+  "updated_label": "Jan 1, 2027, 8:13 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 293,
+  "quote_age_min": 1693,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,40 +204,40 @@
   },
   "narrative": "Risk-off tone. S&P closed -0.8%, 1/11 sectors higher. Energy led (+0.1%); Industrials lagged (-1.5%). Your book: semis (SMH) -1.4%, INTC -1.9%, NVDA -1.3%.",
   "brief": {
-    "asof": "Dec 31, 2026, 8:53 PM ET",
+    "asof": "Jan 1, 2027, 8:13 PM ET",
     "session": "close",
     "picture": "Risk-off tone. S&P closed -0.8%, 1/11 sectors higher. Energy led (+0.1%); Industrials lagged (-1.5%).",
     "rotation": "No clear defensive/cyclical rotation — cyclicals -0.8% vs defensives -0.8%, roughly balanced.",
     "book": "Your book: semis (SMH) -1.4%, INTC -1.9%, NVDA -1.3%.",
-    "week": "Past 5 sessions: Technology closed lower in 4 of 5 (-2.3% cumulative), semis -4.6%. On the week, Energy leads (+2.0%) and Comm Svcs trails (-2.3%).",
+    "week": "Past 5 sessions: Technology closed lower in 5 of 5 (-4.1% cumulative), semis -5.3%. On the week, Energy leads (+1.2%) and Real Estate trails (-4.5%).",
     "watch": "Ahead: watch scheduled macro prints (CPI/PPI, jobs, FOMC) and megacap tech earnings — the swing factors for your semis.",
     "headlines": [
       {
-        "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+        "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+        "headline": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+        "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
         "tag": "Market"
       },
       {
-        "headline": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+        "headline": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
       },
       {
-        "headline": "Why Savara Stock Flatlined on Thursday",
+        "headline": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
         "source": "Yahoo",
         "url": "",
         "tag": "Your book"
