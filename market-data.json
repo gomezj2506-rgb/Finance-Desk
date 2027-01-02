@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2027-01-02T01:13:17.662Z",
-  "updated_label": "Jan 1, 2027, 8:13 PM ET",
+  "updated_utc": "2027-01-02T01:57:36.127Z",
+  "updated_label": "Jan 1, 2027, 8:57 PM ET",
   "session": "close",
   "stamp_prefix": "AT CLOSE ·",
   "status_pill": "CLOSE",
-  "quote_age_min": 1693,
+  "quote_age_min": 1738,
   "stale": false,
   "source": "Finnhub",
   "indices": [
@@ -204,7 +204,7 @@
   },
   "narrative": "Risk-off tone. S&P closed -0.8%, 1/11 sectors higher. Energy led (+0.1%); Industrials lagged (-1.5%). Your book: semis (SMH) -1.4%, INTC -1.9%, NVDA -1.3%.",
   "brief": {
-    "asof": "Jan 1, 2027, 8:13 PM ET",
+    "asof": "Jan 1, 2027, 8:57 PM ET",
     "session": "close",
     "picture": "Risk-off tone. S&P closed -0.8%, 1/11 sectors higher. Energy led (+0.1%); Industrials lagged (-1.5%).",
     "rotation": "No clear defensive/cyclical rotation — cyclicals -0.8% vs defensives -0.8%, roughly balanced.",
